@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Blog Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .blog {
+            background-color: white;
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+
+        a {
+            color: blue;
+            text-decoration: none;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+    </style>
+
+    <script>
+        function subscribe() {
+            alert("Thank you for subscribing to my blog!");
+        }
+    </script>
+</head>
+<body>
+
+    <!-- Blog Title -->
+    <header>
+        <h1>My Simple Blog</h1>
+        <p>Welcome to my blog page</p>
+    </header>
+
+    <!-- Blog Post -->
+    <div class="blog">
+        <h2>First Blog Post</h2>
+
+        <!-- Blog Cover Image -->
+        <img src="https://via.placeholder.com/600x300" alt="Blog Cover Image">
+
+        <!-- Blog Paragraph -->
+        <p>
+            This is my first blog post. I am learning web development using HTML, CSS, and JavaScript.
+        </p>
+
+        <!-- Read More Link -->
+        <a href="#">Read more</a>
+
+        <br><br>
+
+        <!-- Subscribe Button -->
+        <button onclick="subscribe()">Subscribe</button>
+    </div>
+
+</body>
+</html>
